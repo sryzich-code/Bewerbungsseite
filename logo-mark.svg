@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Logo Sergej Ryzich">
+  <title>Sergej Ryzich</title>
+  <rect width="64" height="64" rx="10" fill="#1D2733"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="butt" stroke-linejoin="miter">
+    <path d="M30 15H17.5a7.5 7.5 0 0 0 0 15h5a7.5 7.5 0 0 1 0 15H11"/>
+    <path d="M37 45V15h11a7.5 7.5 0 0 1 0 15H37M45.5 30L53 45"/>
+  </g>
+  <path d="M8 50.5H56" stroke="#F2B705" stroke-width="2.5"/>
+  <circle cx="11" cy="50.5" r="3.6" fill="#F2B705"/>
+  <circle cx="53" cy="50.5" r="3.6" fill="#F2B705"/>
+</svg>
