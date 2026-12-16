@@ -1,18 +1,15 @@
 # Sergej Ryzich
 
-> Bewerberprofil: Quereinsteiger in KI-Automatisierung und KI-Assistenz aus Heilbronn (Baden-Württemberg) mit Praxis aus Produktion, Logistik und Industriemechanik seit 2007. Ab sofort verfügbar.
+> Einstieg in KI-Automatisierung und KI-Assistenz, Entwicklungsziel KI-Manager. Heilbronn, ab sofort verfügbar.
 
-## Kurzprofil
-- Sucht: Einstiegsstelle in KI-Automatisierung oder KI-Assistenz, freiberufliche KI-Projekte, Region Heilbronn
-- Zuletzt: Produktionshelfer / Gruppensprecher bei der AUDI AG, Neckarsulm (07/2024 – 12/2025)
-- Ausbildung: Umschulung zum Industriemechaniker (Läpple GmbH), Umschulung zum Lagerfachhelfer (DEKRA)
-- Weiterbildung: Applied AI Professional (seit 2026)
-- KI-Tools: ChatGPT, Langdock, Canva, Miro, Suno, MS Office (Grundlagen)
-- Stärken: Prozessverständnis, Qualitätssicherung, Fehleranalyse, Teamführung
+- Industrie seit 2007: Produktion, Logistik, Fördertechnik, Automotive
+- 18 Monate Gruppensprecher in der Fahrzeugmontage, AUDI AG Neckarsulm (über Dekra Arbeit), 07/2024 bis 12/2025
+- Umschulungen: Industriemechaniker (Läpple GmbH), Lagerfachhelfer (DEKRA GmbH)
+- Weiterbildung „Applied AI Professional“ seit 23.11.2026
+- Im täglichen Einsatz: Bewerbungs-Autopilot und Smart Inbox (Claude)
+- Getestet: KI-Produktionsplaner (Agent mit App in Langdock), Lern-Coach mit Quiz und Karteikarten (Langdock)
+- Werkzeuge: Claude, Langdock, ChatGPT, Canva, Miro, Suno, MS Office (Grundlagen)
+- Sucht: Einstieg in KI-Automatisierung oder KI-Assistenz, freiberufliche KI-Projekte, Region Heilbronn
 
-## Kontakt
-- E-Mail: sryzich@gmail.com
-- Telefon: +49 176 45654845
-
-## Seiten
-- [Bewerberprofil](https://www.sergej-ryzich.de/): Werdegang, Kompetenzen, Projekte, Kontakt
+Kontakt: sryzich@gmail.com, +49 176 45654845, https://www.linkedin.com/in/sergej-ryzich-6a92312bb
+Seite: https://sergejryzich.de/

@@ -1,16 +1,4 @@
 User-agent: *
 Allow: /
 
-# KI-Crawler ausdrücklich erlaubt, damit KI-Suchen das Profil finden
-User-agent: GPTBot
-Allow: /
-User-agent: OAI-SearchBot
-Allow: /
-User-agent: ClaudeBot
-Allow: /
-User-agent: PerplexityBot
-Allow: /
-User-agent: Google-Extended
-Allow: /
-
-Sitemap: https://www.sergej-ryzich.de/sitemap.xml
+Sitemap: https://sergejryzich.de/sitemap.xml
